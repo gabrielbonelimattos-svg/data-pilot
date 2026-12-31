@@ -207,12 +207,3 @@ Este projeto reúne os quatro caminhos de evolução sugeridos nas aulas:
 O modelo `openrouter/free` tem limite de requisições por minuto e pode variar de velocidade (eventualmente retornando erro temporário `429` ou `5xx`). O `src/agent.py` já aplica retentativas automáticas para falhas transitórias e exibe mensagens claras na interface. Caso decida trocar de modelo no `.env`, confirme no catálogo do OpenRouter se ele suporta **tool calling** (chamada de ferramentas).
 
 ---
-
-## ✅ Checklist antes de publicar no GitHub
-
-- [x] `.env` está no `.gitignore`, e apenas `.env.example` é versionado
-- [x] Números do chat batem com os do painel (validado por `pytest` e em execução real no OpenRouter)
-- [x] Prints reais do painel (`docs/painel.png`) e de uma conversa respondida (`docs/conversa.png`) incluídos
-- [x] Todos os arquivos e pastas citados neste README existem e têm conteúdo
-- [ ] Repositório público na sua conta do GitHub com nome legível (`data-pilot`)
-- [ ] Enviar o link do repositório (não de um arquivo interno)
