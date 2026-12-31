@@ -48,4 +48,32 @@ Gravação de data/processed/sales_clean.csv com ; como separador e , como decim
 <img width="1861" height="216" alt="download" src="https://github.com/user-attachments/assets/251e6fd1-759a-43a6-a3b9-c8939c522fa6" />
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1861.329 215.60000000000002" width="1861.329" height="215.60000000000002" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
 
-  
+
+
+📁 Estrutura do projeto
+
+
+data-pilot/
+├── .env.example                 # Modelo de variáveis de ambiente (versionado)
+├── .gitignore                   # Impede versionar .env, .venv e cache
+├── README.md                    # Documentação do projeto
+├── requirements.txt             # Dependências Python
+├── app.py                       # Interface Streamlit (Painel + Chat)
+├── data/
+│   ├── raw/
+│   │   └── sales.csv            # Base bruta de vendas
+│   └── processed/
+│       └── sales_clean.csv      # Base limpa (sep=';' e decimal=',')
+├── docs/
+│   ├── painel.png               # Print do painel em execução
+│   └── conversa.png             # Print do menu de conversa com os dados
+├── src/
+│   ├── __init__.py
+│   ├── config.py                # Caminhos e variáveis de ambiente (.env)
+│   ├── generate_sample_data.py  # Gerador determinístico de sales.csv
+│   ├── prepare_data.py          # Limpeza, padronização e CSV limpo
+│   ├── metrics.py               # Funções puras de métricas de negócio
+│   ├── tools.py                 # Descrições (schema) e execução das ferramentas
+│   └── agent.py                 # Loop de tool calling direto com o OpenRouter
+└── tests/
+    └── test_data_pilot.py       # Testes das camadas e consistência painel vs. chat
