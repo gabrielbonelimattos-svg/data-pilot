@@ -53,6 +53,7 @@ Gravação de data/processed/sales_clean.csv com ; como separador e , como decim
 📁 Estrutura do projeto
 
 
+text
 data-pilot/
 ├── .env.example                 # Modelo de variáveis de ambiente (versionado)
 ├── .gitignore                   # Impede versionar .env, .venv e cache
